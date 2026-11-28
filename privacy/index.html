@@ -15,7 +15,8 @@
     <h2>기기 저장과 개발자의 정보 수집</h2>
     <p>이 방침은 뷰토피아 안드로이드 앱과 윈도우 PC판에 모두 적용됩니다. 뷰토피아는 사용자가 선택한 문서, 읽기 위치, 책갈피, 형광펜, 설정 등을 기기에서 처리합니다. 앱 전용 개발자 서버가 없으며 앱 사용을 통해 개발자가 개인정보를 수집하지 않습니다. 광고 또는 분석 SDK를 사용하지 않습니다.</p>
     <h2>선택적 클라우드 동기화</h2>
-    <p>동기화를 켜면 책 파일 및 읽기 기록이 설정에 따라 HTTPS로 사용자의 클라우드 계정과 직접 오갑니다. 연결한 계정의 이메일 주소가 계정 표시를 위해 기기에서 사용될 수 있습니다. 관련 데이터는 해당 서비스 약관 및 개인정보처리방침의 적용을 받습니다.</p>
+    <p>기록 동기화를 켜면 파일 이름, 읽던 위치, 읽은 시각과 기기 종류, 책갈피·메모·형광펜, 독서 통계와 동기화 대상 설정이 HTTPS로 본인의 클라우드에 저장됩니다. 책 파일 동기화를 선택하면 책의 내용도 전송됩니다. 해당 서비스의 약관과 개인정보처리방침이 적용됩니다.</p>
+    <p>연결한 책을 다시 찾기 위해 기록에 제공자의 계정 ID, 파일 참조와 내용 확인용 해시가 포함될 수 있습니다. 로그인 이메일은 기기에서 계정을 표시하는 데 사용합니다. 새로 작성하는 독서 기록에서는 로그인 이메일을 제외합니다. 이전 버전이 저장한 기록이나 사용자가 작성한 메모·파일명에는 이메일이 남아 있을 수 있습니다.</p>
     <ul>
       <li>Google Drive는 기록에 숨겨진 앱 데이터 공간(drive.appdata)을 사용하고 책 파일에는 앱이 생성하거나 접근 권한을 받은 파일 범위(drive.file)를 사용합니다.</li>
       <li>Dropbox는 앱 폴더를 사용합니다. 기존 폴더를 서재로 연결하는 기능은 제공되는 빌드에서 별도의 전체 Dropbox 권한 동의를 받고 사용자가 선택한 폴더에서 동작합니다.</li>
@@ -34,7 +35,8 @@
     <h3>On-device storage and developer collection</h3>
     <p>This policy applies to both the Viewtopia Android app and the Windows PC version. Viewtopia handles your selected documents, reading positions, bookmarks, highlights, and settings on your device. Viewtopia has no developer-operated app server. The developer does not collect personal information through the app. The app includes no advertising or analytics SDKs.</p>
     <h3>Optional cloud sync</h3>
-    <p>When you enable sync, book files and reading information transfer directly over HTTPS between your device and your own cloud account, according to your settings. The app may use your email address on the device to show which account is connected. Your cloud provider’s terms and privacy policy apply.</p>
+    <p>When you enable reading sync, Viewtopia saves file names, reading positions, reading times and device types, bookmarks, notes, highlights, reading statistics and selected settings to your own cloud account over HTTPS. Enabling book file sync also transfers the contents of the books. Your cloud provider’s terms and privacy policy apply.</p>
+    <p>To find a linked book again, the record can include a provider account ID, a file reference and a hash used to verify the contents. Viewtopia uses your sign-in email on your device to identify the connected account and omits it from newly written reading records. Records from older releases and text you supply in notes or file names may still contain email addresses.</p>
     <ul>
       <li>Google Drive uses hidden app storage (drive.appdata) for reading records and file-level access (drive.file) for book files created by or authorized for the app.</li>
       <li>Dropbox uses its app folder. In builds supporting existing folders as a library, that feature requests separate full Dropbox access and operates on folders you select.</li>
