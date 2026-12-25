@@ -11,18 +11,17 @@
   <nav aria-label="페이지"><a href="../">뷰토피아</a><a href="#ko">한국어</a><a href="#en" lang="en">English</a></nav>
   <section id="ko" aria-labelledby="title-ko">
     <h1 id="title-ko">개인정보처리방침</h1>
-    <p>뷰토피아 · 시행일 <time datetime="2026-11-28">2026년 11월 28일</time></p>
+    <p>뷰토피아 · 시행일 <time datetime="2026-12-25">2026년 12월 25일</time></p>
     <h2>기기 저장과 개발자의 정보 수집</h2>
     <p>이 방침은 뷰토피아 안드로이드 앱과 윈도우 PC판에 모두 적용됩니다. 뷰토피아는 사용자가 선택한 문서, 읽기 위치, 책갈피, 형광펜, 설정 등을 기기에서 처리합니다. 앱 전용 개발자 서버가 없으며 앱 사용을 통해 개발자가 개인정보를 수집하지 않습니다. 광고 또는 분석 SDK를 사용하지 않습니다.</p>
     <h2>선택적 클라우드 동기화</h2>
-    <p>기록 동기화를 켜면 파일 이름, 읽던 위치, 읽은 시각과 기기 종류, 책갈피·메모·형광펜, 독서 통계와 동기화 대상 설정이 HTTPS로 본인의 클라우드에 저장됩니다. 책 파일 동기화를 선택하면 책의 내용도 전송됩니다. 해당 서비스의 약관과 개인정보처리방침이 적용됩니다.</p>
-    <p>연결한 책을 다시 찾기 위해 기록에 제공자의 계정 ID, 파일 참조와 내용 확인용 해시가 포함될 수 있습니다. 로그인 이메일은 기기에서 계정을 표시하는 데 사용합니다. 새로 작성하는 독서 기록에서는 로그인 이메일을 제외합니다. 이전 버전이 저장한 기록이나 사용자가 작성한 메모·파일명에는 이메일이 남아 있을 수 있습니다.</p>
+    <p>클라우드 계정을 연결했을 때만 동기화합니다. 파일 이름, 읽던 위치, 읽은 시각, 기기 종류, 책갈피·메모·형광펜, 독서 통계와 설정이 HTTPS로 사용자 본인의 클라우드에 저장됩니다. 책 파일 동기화를 켜면 책 파일도 저장됩니다.</p>
+    <p>같은 책을 다시 찾기 위해 기록에 클라우드 계정 ID와 파일 정보가 포함될 수 있습니다. 로그인 이메일은 기기에서 연결된 계정을 표시하는 데 사용합니다.</p>
     <ul>
-      <li>Google Drive는 기록에 숨겨진 앱 데이터 공간(drive.appdata)을 사용하고 책 파일에는 앱이 생성하거나 접근 권한을 받은 파일 범위(drive.file)를 사용합니다.</li>
-      <li>Dropbox는 앱 폴더를 사용합니다. 기존 폴더를 서재로 연결하는 기능은 제공되는 빌드에서 별도의 전체 Dropbox 권한 동의를 받고 사용자가 선택한 폴더에서 동작합니다.</li>
-      <li>OneDrive는 제공되는 빌드에서 앱 폴더(Files.ReadWrite.AppFolder)를 사용합니다.</li>
+      <li>Google Drive: 앱 전용 공간(drive.appdata)과, 앱이 만들었거나 접근을 허용받은 파일(drive.file)만 사용합니다.</li>
+      <li>Dropbox: 전체 접근 권한으로 로그인합니다. 사용자가 정한 책 폴더(기본 /Viewtopia)의 책과 그 안의 동기화 기록을 읽고 씁니다. 문리더(Moon+ Reader) 폴더가 있으면 책 폴더로 추가하고, 문리더의 읽던 위치 기록은 읽기만 합니다.</li>
     </ul>
-    <p>앱이 직접 보관하는 로그인의 갱신 토큰은 기기의 보안 저장소(안드로이드 보안 저장소, 윈도우 자격 증명 보호 기능)에 보관합니다. 안드로이드에서 Google 로그인 자격 증명은 기기의 Google 로그인 기능이 관리하고, PC판에서는 브라우저로 로그인한 뒤 받은 갱신 토큰을 위의 보안 저장소에 보관합니다.</p>
+    <p>로그인 토큰은 기기의 보안 저장소에 보관합니다. 안드로이드의 Google 로그인은 기기의 Google 로그인 기능이 관리합니다.</p>
     <h2>읽어주기</h2>
     <p>본문을 기기에서 선택된 음성 엔진으로 전달합니다. 음성 엔진 자체의 네트워크 사용은 엔진 및 음성 설정에 따릅니다.</p>
     <h2>보관과 삭제</h2>
@@ -31,18 +30,17 @@
   </section>
   <section id="en" lang="en" aria-labelledby="title-en">
     <h2 id="title-en">Viewtopia Privacy Policy</h2>
-    <p>Effective <time datetime="2026-11-28">November 28, 2026</time></p>
+    <p>Effective <time datetime="2026-12-25">December 25, 2026</time></p>
     <h3>On-device storage and developer collection</h3>
     <p>This policy applies to both the Viewtopia Android app and the Windows PC version. Viewtopia handles your selected documents, reading positions, bookmarks, highlights, and settings on your device. Viewtopia has no developer-operated app server. The developer does not collect personal information through the app. The app includes no advertising or analytics SDKs.</p>
     <h3>Optional cloud sync</h3>
-    <p>When you enable reading sync, Viewtopia saves file names, reading positions, reading times and device types, bookmarks, notes, highlights, reading statistics and selected settings to your own cloud account over HTTPS. Enabling book file sync also transfers the contents of the books. Your cloud provider’s terms and privacy policy apply.</p>
-    <p>To find a linked book again, the record can include a provider account ID, a file reference and a hash used to verify the contents. Viewtopia uses your sign-in email on your device to identify the connected account and omits it from newly written reading records. Records from older releases and text you supply in notes or file names may still contain email addresses.</p>
+    <p>Sync works only after you connect a cloud account. File names, reading positions, reading times, device types, bookmarks, notes, highlights, reading statistics and settings are saved to your own cloud account over HTTPS. If you turn on book file sync, your book files are saved there too.</p>
+    <p>To find the same book again, records can include your cloud account ID and file details. Your sign-in email is used on your device to show which account is connected.</p>
     <ul>
-      <li>Google Drive uses hidden app storage (drive.appdata) for reading records and file-level access (drive.file) for book files created by or authorized for the app.</li>
-      <li>Dropbox uses its app folder. In builds supporting existing folders as a library, that feature requests separate full Dropbox access and operates on folders you select.</li>
-      <li>OneDrive uses its app folder (Files.ReadWrite.AppFolder) in builds where it is available.</li>
+      <li>Google Drive: uses only hidden app storage (drive.appdata) and files the app created or was given access to (drive.file).</li>
+      <li>Dropbox: signs in with full Dropbox access. The app reads and writes books and sync records in the book folders you choose (default /Viewtopia). If a Moon+ Reader folder exists, it is added as a book folder, and Moon+ Reader’s reading position records are only read, never changed.</li>
     </ul>
-    <p>Refresh tokens held directly by Viewtopia are stored in secure storage on your device (Android secure storage, or Windows credential protection on PC). On Android, Google Sign-In credentials are managed by Google Sign-In on the device; on the PC version, you sign in through your browser and the resulting refresh token is kept in that secure storage.</p>
+    <p>Sign-in tokens are kept in secure storage on your device. On Android, Google sign-in is managed by the device’s Google Sign-In.</p>
     <h3>Read aloud</h3>
     <p>The app passes text to your device’s selected speech engine. The engine’s network use depends on the engine and voice settings.</p>
     <h3>Retention and deletion</h3>
